@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Christopher Baffour!
 
-<!--
-**ChrisBaffour/ChrisBaffour** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Information Technology Student** at George Mason University (Dean's List | Expected Grad: May 2028)  
+🤖 **Break Through Tech AI Studio Fellow** | Aspiring AI/ML & Software Development Professional  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 About Me
+I am an IT student driven by a passion for solving complex technical problems through software engineering, artificial intelligence, and hardware architecture. Currently, I am expanding my skills in machine learning algorithms, data processing pipelines, and database management.
+
+- 🔭 **Currently Working On:** Building predictive AI models and data pipelines as part of the Break Through Tech AI program.
+- 🌱 **Learning:** Advanced Python, Machine Learning Foundations, and Database Systems.
+- 🎯 **Career Goal:** Seeking AI/ML, Data Science, or Software Engineering Internship opportunities.
+
+---
+
+### 🛠 Tech Stack
+- **Languages:** Python, Java, SQL, HTML5, CSS
+- **Frameworks & Libraries:** Pandas, NumPy, Scikit-learn
+- **Tools & Environments:** Git, GitHub, Jupyter Notebooks, VS Code, UNIX/Linux, Windows, Web Servers
+- **Hardware & IT:** System Architecture, Hardware Configuration, Diagnostic Stress Testing
+
+---
+
+### 🚀 Featured Projects
+- **Break Through Tech AI Studio Projects** — Developing end-to-end machine learning pipelines and models in collaboration with industry mentors.
+- **[System Builder & Hardware Diagnostics](https://github.com/ChrisBaffour/AI-Program-Stuff)** — Custom-built high-performance workstations with rigorous diagnostic benchmarking to achieve 100% component stability.
+
+---
+
+### 📫 Connect With Me
+- 💼 **LinkedIn:** [linkedin.com/in/christopher-baffour](https://www.linkedin.com/in/christopher-baffour/)
+- 📧 **Email:** [chrisbaffour48@outlook.com](mailto:chrisbaffour48@outlook.com)
